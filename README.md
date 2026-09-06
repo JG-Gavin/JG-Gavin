@@ -2,6 +2,7 @@
 <h3>A <a href="https://github.com/JG-Gavin">student</a> passionate about robotics, AI, and engineering.</h3>
 
 <h2>💻 Python Projects:</h2>
+
 - [Python 1-Hour Challenge](https://github.com/JG-Gavin/python-1-hour-challenge)
 <!--
 - <b>Data Structures and Algorithms Practice (AlgoExpert)</b>
